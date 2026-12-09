@@ -19,12 +19,12 @@ document.addEventListener("DOMContentLoaded", () => {
     const feedback = document.getElementById("formFeedback");
     if (!form) return;
 
-    const EMAIL_TO = "moh.allam78@gmail.com";
+    const EMAIL_TO = "amrallam1060@gmail.com";
     const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
     function show(msg, type) {
         feedback.textContent = msg;
-        feedback.className = "feedback-msg " + type;
+        feedback.className = "feedback " + type;
     }
 
     form.addEventListener("submit", (e) => {

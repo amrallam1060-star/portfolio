@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Services & Projects | Amr Allam</title>
     <meta name="description" content="Services offered by Amr Allam (web development, editing, Python programming) and a selection of his projects.">
-    <meta name="theme-color" content="#1a1a5e">
+    <meta name="theme-color" content="#2437ff">
     <meta property="og:title" content="Services & Projects | Amr Allam">
     <meta property="og:description" content="Services offered by Amr Allam (web development, editing, Python programming) and a selection of his projects.">
     <meta property="og:type" content="website">
@@ -13,83 +13,74 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-services">
+<body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="header">
-        <a id="head" href="index.html">Amr Allam</a>
-        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><span aria-hidden="true">☰</span></button>
-        <nav class="links_Up" id="nav" aria-label="Main">
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="services.html" class="active" aria-current="page">Services</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-    </header>
+    <div class="band">
+        <header class="top">
+            <a class="logo" href="index.html">Amr Allam</a>
+            <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><span aria-hidden="true">☰</span></button>
+            <nav class="nav" id="nav" aria-label="Main">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html" class="active" aria-current="page">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+        <div class="page-head">
+            <h1>Services and projects</h1>
+            <p>What I can build for you, and what I've already built.</p>
+        </div>
+    </div>
 
     <main id="main">
-        <div class="page-body">
-            <section class="sub-section">
-                <h2 class="inner-title">What I Do</h2>
-                <div class="grid-container">
-                    <article class="card">
-                        <i class="fa-solid fa-laptop-code card-icon"></i>
-                        <h3>Web Development</h3>
-                        <p>Building clean, modern, responsive websites using HTML, CSS, and JavaScript.</p>
-                    </article>
-                    <article class="card">
-                        <i class="fa-solid fa-photo-film card-icon"></i>
-                        <h3>Editing</h3>
-                        <p>Editing videos and photos exactly the way you want them.</p>
-                    </article>
-                    <article class="card">
-                        <i class="fa-solid fa-terminal card-icon"></i>
-                        <h3>Python Programming</h3>
-                        <p>Writing scripts, building tools, and laying the foundations for Machine Learning applications.</p>
-                    </article>
-                </div>
-            </section>
+        <section class="wrap">
+            <h2>What I do</h2>
+            <div class="grid">
+                <article class="card"><i class="fa-solid fa-laptop-code"></i><h3>Web Development</h3><p>Responsive websites and web apps, from the front end in HTML, CSS and JavaScript to the back end in Django.</p></article>
+                <article class="card"><i class="fa-solid fa-photo-film"></i><h3>Editing</h3><p>Editing videos and photos exactly the way you want them.</p></article>
+                <article class="card"><i class="fa-solid fa-terminal"></i><h3>Python Programming</h3><p>Scripts, tools and the foundations for Machine Learning applications.</p></article>
+            </div>
+        </section>
 
-            <section class="sub-section">
-                <h2 class="inner-title">My Projects</h2>
-                <div class="grid-container">
-                    <article class="project-card">
-                        <img src="photos/project-web.webp" alt="Screenshot of the Web Design project's home page" loading="lazy" width="900" height="434">
-                        <div class="p-info">
-                            <h3>Web Design</h3>
-                            <p>A glassmorphism landing page with a responsive feature grid.</p>
-                            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-                            <!-- Add your links here, for example:
-                            <div class="p-links"><a href="LIVE_URL" class="p-btn">Live Demo</a><a href="GITHUB_URL" class="p-btn git"><i class="fa-brands fa-github"></i> Code</a></div> -->
-                        </div>
-                    </article>
-                    <article class="project-card">
-                        <img src="photos/project-pirsonalize.webp" alt="Python code for a Person class" loading="lazy" width="700" height="766">
-                        <div class="p-info">
-                            <h3>Personalize</h3>
-                            <p>A Python app built around a Person class, with a Kivy interface.</p>
-                            <ul class="tags"><li>Python 3.12</li><li>Kivy</li></ul>
-                        </div>
-                    </article>
-                    <article class="project-card">
-                        <img class="fit" src="photos/project-network.webp" alt="Network diagram with two routers and four subnets: HR, Sales, IT and Servers" loading="lazy" width="900" height="391">
-                        <div class="p-info">
-                            <h3>Company Network</h3>
-                            <p>A network of four subnets (HR, Sales, IT, Servers) connected through two routers.</p>
-                            <ul class="tags"><li>Cisco Packet Tracer</li><li>Routing</li><li>Subnetting</li></ul>
-                        </div>
-                    </article>
-                </div>
-            </section>
-        </div>
+        <section class="wrap">
+            <h2>Projects</h2>
+            <div class="grid">
+                <article class="project featured">
+                    <span class="badge">Full-stack</span>
+                    <h3>Smart Car Service</h3>
+                    <ul class="points">
+                        <li>Helps users track car maintenance schedules and book appointments.</li>
+                        <li>Includes an integrated AI assistant.</li>
+                        <li>Front end in HTML, CSS and JavaScript; back end in Python and Django; PostgreSQL database.</li>
+                    </ul>
+                    <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Django</li><li>PostgreSQL</li></ul>
+                    <!-- Add links: <p style="margin-top:22px"><a class="btn btn-primary" href="LIVE_URL">Live Demo</a></p> -->
+                </article>
+                <article class="project">
+                    <img src="photos/project-web.webp" alt="Screenshot of the Web Design project's home page" loading="lazy" width="900" height="434">
+                    <div class="info"><h3>Web Design</h3><p>A glassmorphism landing page with a responsive feature grid.</p><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+                </article>
+                <article class="project">
+                    <img src="photos/project-pirsonalize.webp" alt="Python code for a Person class" loading="lazy" width="700" height="766">
+                    <div class="info"><h3>Personalize</h3><p>A Python app built around a Person class, with a Kivy interface.</p><ul class="chips"><li>Python 3.12</li><li>Kivy</li></ul></div>
+                </article>
+                <article class="project">
+                    <img class="fit" src="photos/project-network.webp" alt="Network diagram with two routers and four subnets: HR, Sales, IT and Servers" loading="lazy" width="900" height="391">
+                    <div class="info"><h3>Company Network</h3><p>Four subnets (HR, Sales, IT, Servers) connected through two routers.</p><ul class="chips"><li>Cisco Packet Tracer</li><li>Routing</li><li>Subnetting</li></ul></div>
+                </article>
+                <article class="project">
+                    <div class="info"><h3>Personal Portfolio Website</h3><p>This site: a responsive portfolio to showcase projects and contact information.</p><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+                </article>
+            </div>
+        </section>
     </main>
 
     <footer class="footer">
         <p>All Rights Reserved © <span id="year">2026</span> | Amr Allam</p>
     </footer>
-
     <script src="script.js"></script>
 </body>
 </html>
